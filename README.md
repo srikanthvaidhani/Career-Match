@@ -1,4 +1,4 @@
-# Career Match V5.4 | Live only
+# Career Match 
 
 Upload a PDF or DOCX, review extracted skills and find entry-level jobs. This edition uses live providers only. The role dictionary provides search terms, never vacancies. Historical release notes cover earlier editions.
 
