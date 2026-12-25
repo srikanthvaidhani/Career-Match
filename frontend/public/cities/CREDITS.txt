@@ -1,0 +1,1 @@
+City names derived from GeoNames https://www.geonames.org/ via cities.json 1.1.67 by lutangar https://github.com/lutangar/cities.json under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Names grouped by country, deduplicated and supplemented with Indian employment locations. See LICENSE.txt.

@@ -1,0 +1,1267 @@
+[
+  {
+    "title": "Java Developer",
+    "required": [
+      "Java",
+      "Spring Boot",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "required": [
+      "Java",
+      "Spring Boot",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "required": [
+      "Java",
+      "Spring Boot",
+      "JUnit",
+      "Python"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "required": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Java Developer",
+    "required": [
+      "Java",
+      "Spring Boot",
+      "REST API",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "required": [
+      "Java",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "required": [
+      "Java",
+      "SQL",
+      "Redis"
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "required": [
+      "Java",
+      "SQL",
+      "Docker",
+      "Python"
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "required": [
+      "Java",
+      "SQL",
+      "Git",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Backend Developer",
+    "required": [
+      "Java",
+      "SQL",
+      "Redis",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "required": [
+      "JavaScript",
+      "React",
+      "HTML"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "required": [
+      "JavaScript",
+      "React",
+      "CSS"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "required": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Python"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "required": [
+      "JavaScript",
+      "React",
+      "HTML",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Frontend Developer",
+    "required": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "required": [
+      "React",
+      "Java",
+      "Spring Boot"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "required": [
+      "React",
+      "Java",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "required": [
+      "React",
+      "Java",
+      "JavaScript",
+      "Python"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "required": [
+      "React",
+      "Java",
+      "Spring Boot",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "required": [
+      "React",
+      "Java",
+      "SQL",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Software Engineer",
+    "required": [
+      "Java",
+      "OOP",
+      "Git"
+    ]
+  },
+  {
+    "title": "Software Engineer",
+    "required": [
+      "Java",
+      "OOP",
+      "DSA"
+    ]
+  },
+  {
+    "title": "Software Engineer",
+    "required": [
+      "Java",
+      "OOP",
+      "Linux",
+      "Python"
+    ]
+  },
+  {
+    "title": "Software Engineer",
+    "required": [
+      "Java",
+      "OOP",
+      "Git",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Software Engineer",
+    "required": [
+      "Java",
+      "OOP",
+      "DSA",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Graduate Engineer Trainee",
+    "required": [
+      "C",
+      "Electronics",
+      "Python"
+    ]
+  },
+  {
+    "title": "Graduate Engineer Trainee",
+    "required": [
+      "C",
+      "Electronics",
+      "Multimeter"
+    ]
+  },
+  {
+    "title": "Graduate Engineer Trainee",
+    "required": [
+      "C",
+      "Electronics",
+      "PCB",
+      "Python"
+    ]
+  },
+  {
+    "title": "Graduate Engineer Trainee",
+    "required": [
+      "C",
+      "Electronics",
+      "Python",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Graduate Engineer Trainee",
+    "required": [
+      "C",
+      "Electronics",
+      "Multimeter",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "required": [
+      "Python",
+      "Django",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "required": [
+      "Python",
+      "Django",
+      "Git"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "required": [
+      "Python",
+      "Django",
+      "REST API"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "required": [
+      "Python",
+      "Django",
+      "SQL",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Python Developer",
+    "required": [
+      "Python",
+      "Django",
+      "Git",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "React Developer",
+    "required": [
+      "React",
+      "JavaScript",
+      "CSS"
+    ]
+  },
+  {
+    "title": "React Developer",
+    "required": [
+      "React",
+      "JavaScript",
+      "Redux"
+    ]
+  },
+  {
+    "title": "React Developer",
+    "required": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "Python"
+    ]
+  },
+  {
+    "title": "React Developer",
+    "required": [
+      "React",
+      "JavaScript",
+      "CSS",
+      "Testing"
+    ]
+  },
+  {
+    "title": "React Developer",
+    "required": [
+      "React",
+      "JavaScript",
+      "Redux",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Application Developer",
+    "required": [
+      "C#",
+      "SQL",
+      ".NET"
+    ]
+  },
+  {
+    "title": "Application Developer",
+    "required": [
+      "C#",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "title": "Application Developer",
+    "required": [
+      "C#",
+      "SQL",
+      "Azure",
+      "Python"
+    ]
+  },
+  {
+    "title": "Application Developer",
+    "required": [
+      "C#",
+      "SQL",
+      ".NET",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Application Developer",
+    "required": [
+      "C#",
+      "SQL",
+      "Git",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Embedded Software Engineer",
+    "required": [
+      "Embedded C",
+      "ARM",
+      "SPI"
+    ]
+  },
+  {
+    "title": "Embedded Software Engineer",
+    "required": [
+      "Embedded C",
+      "ARM",
+      "UART"
+    ]
+  },
+  {
+    "title": "Embedded Software Engineer",
+    "required": [
+      "Embedded C",
+      "ARM",
+      "RTOS",
+      "Python"
+    ]
+  },
+  {
+    "title": "Embedded Software Engineer",
+    "required": [
+      "Embedded C",
+      "ARM",
+      "SPI",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Embedded Software Engineer",
+    "required": [
+      "Embedded C",
+      "ARM",
+      "UART",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "required": [
+      "C",
+      "ARM",
+      "I2C"
+    ]
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "required": [
+      "C",
+      "ARM",
+      "Embedded C"
+    ]
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "required": [
+      "C",
+      "ARM",
+      "Microcontrollers",
+      "Python"
+    ]
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "required": [
+      "C",
+      "ARM",
+      "I2C",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Embedded Systems Engineer",
+    "required": [
+      "C",
+      "ARM",
+      "Embedded C",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Firmware Engineer",
+    "required": [
+      "C++",
+      "Embedded C",
+      "RTOS"
+    ]
+  },
+  {
+    "title": "Firmware Engineer",
+    "required": [
+      "C++",
+      "Embedded C",
+      "ARM"
+    ]
+  },
+  {
+    "title": "Firmware Engineer",
+    "required": [
+      "C++",
+      "Embedded C",
+      "JTAG",
+      "Python"
+    ]
+  },
+  {
+    "title": "Firmware Engineer",
+    "required": [
+      "C++",
+      "Embedded C",
+      "RTOS",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Firmware Engineer",
+    "required": [
+      "C++",
+      "Embedded C",
+      "ARM",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "IoT Developer",
+    "required": [
+      "IoT",
+      "Arduino",
+      "MQTT"
+    ]
+  },
+  {
+    "title": "IoT Developer",
+    "required": [
+      "IoT",
+      "Arduino",
+      "ESP32"
+    ]
+  },
+  {
+    "title": "IoT Developer",
+    "required": [
+      "IoT",
+      "Arduino",
+      "Python"
+    ]
+  },
+  {
+    "title": "IoT Developer",
+    "required": [
+      "IoT",
+      "Arduino",
+      "MQTT",
+      "Testing"
+    ]
+  },
+  {
+    "title": "IoT Developer",
+    "required": [
+      "IoT",
+      "Arduino",
+      "ESP32",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "VLSI Design Engineer",
+    "required": [
+      "Verilog",
+      "RTL",
+      "VLSI"
+    ]
+  },
+  {
+    "title": "VLSI Design Engineer",
+    "required": [
+      "Verilog",
+      "RTL",
+      "FPGA"
+    ]
+  },
+  {
+    "title": "VLSI Design Engineer",
+    "required": [
+      "Verilog",
+      "RTL",
+      "Tcl",
+      "Python"
+    ]
+  },
+  {
+    "title": "VLSI Design Engineer",
+    "required": [
+      "Verilog",
+      "RTL",
+      "VLSI",
+      "Testing"
+    ]
+  },
+  {
+    "title": "VLSI Design Engineer",
+    "required": [
+      "Verilog",
+      "RTL",
+      "FPGA",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Verification Engineer",
+    "required": [
+      "SystemVerilog",
+      "UVM",
+      "Verilog"
+    ]
+  },
+  {
+    "title": "Verification Engineer",
+    "required": [
+      "SystemVerilog",
+      "UVM",
+      "RTL"
+    ]
+  },
+  {
+    "title": "Verification Engineer",
+    "required": [
+      "SystemVerilog",
+      "UVM",
+      "Python"
+    ]
+  },
+  {
+    "title": "Verification Engineer",
+    "required": [
+      "SystemVerilog",
+      "UVM",
+      "Verilog",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Verification Engineer",
+    "required": [
+      "SystemVerilog",
+      "UVM",
+      "RTL",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Electronics Engineer",
+    "required": [
+      "Electronics",
+      "PCB",
+      "Oscilloscope"
+    ]
+  },
+  {
+    "title": "Electronics Engineer",
+    "required": [
+      "Electronics",
+      "PCB",
+      "Multimeter"
+    ]
+  },
+  {
+    "title": "Electronics Engineer",
+    "required": [
+      "Electronics",
+      "PCB",
+      "C",
+      "Python"
+    ]
+  },
+  {
+    "title": "Electronics Engineer",
+    "required": [
+      "Electronics",
+      "PCB",
+      "Oscilloscope",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Electronics Engineer",
+    "required": [
+      "Electronics",
+      "PCB",
+      "Multimeter",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "PCB Design Engineer",
+    "required": [
+      "PCB",
+      "KiCad",
+      "Electronics"
+    ]
+  },
+  {
+    "title": "PCB Design Engineer",
+    "required": [
+      "PCB",
+      "KiCad",
+      "Altium"
+    ]
+  },
+  {
+    "title": "PCB Design Engineer",
+    "required": [
+      "PCB",
+      "KiCad",
+      "SPICE",
+      "Python"
+    ]
+  },
+  {
+    "title": "PCB Design Engineer",
+    "required": [
+      "PCB",
+      "KiCad",
+      "Electronics",
+      "Testing"
+    ]
+  },
+  {
+    "title": "PCB Design Engineer",
+    "required": [
+      "PCB",
+      "KiCad",
+      "Altium",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Hardware Engineer",
+    "required": [
+      "Electronics",
+      "ARM",
+      "PCB"
+    ]
+  },
+  {
+    "title": "Hardware Engineer",
+    "required": [
+      "Electronics",
+      "ARM",
+      "JTAG"
+    ]
+  },
+  {
+    "title": "Hardware Engineer",
+    "required": [
+      "Electronics",
+      "ARM",
+      "FPGA",
+      "Python"
+    ]
+  },
+  {
+    "title": "Hardware Engineer",
+    "required": [
+      "Electronics",
+      "ARM",
+      "PCB",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Hardware Engineer",
+    "required": [
+      "Electronics",
+      "ARM",
+      "JTAG",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Network Engineer",
+    "required": [
+      "TCP/IP",
+      "Linux",
+      "DNS"
+    ]
+  },
+  {
+    "title": "Network Engineer",
+    "required": [
+      "TCP/IP",
+      "Linux",
+      "Routing"
+    ]
+  },
+  {
+    "title": "Network Engineer",
+    "required": [
+      "TCP/IP",
+      "Linux",
+      "Wireshark",
+      "Python"
+    ]
+  },
+  {
+    "title": "Network Engineer",
+    "required": [
+      "TCP/IP",
+      "Linux",
+      "DNS",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Network Engineer",
+    "required": [
+      "TCP/IP",
+      "Linux",
+      "Routing",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "required": [
+      "AWS",
+      "Linux",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "required": [
+      "AWS",
+      "Linux",
+      "Terraform"
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "required": [
+      "AWS",
+      "Linux",
+      "Python"
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "required": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "required": [
+      "AWS",
+      "Linux",
+      "Terraform",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "required": [
+      "Docker",
+      "Linux",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "required": [
+      "Docker",
+      "Linux",
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "required": [
+      "Docker",
+      "Linux",
+      "Git",
+      "Python"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "required": [
+      "Docker",
+      "Linux",
+      "CI/CD",
+      "Testing"
+    ]
+  },
+  {
+    "title": "DevOps Engineer",
+    "required": [
+      "Docker",
+      "Linux",
+      "Kubernetes",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "required": [
+      "SQL",
+      "Excel",
+      "Power BI"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "required": [
+      "SQL",
+      "Excel",
+      "Python"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "required": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Python"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "required": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Data Analyst",
+    "required": [
+      "SQL",
+      "Excel",
+      "Python",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "required": [
+      "Python",
+      "Pandas",
+      "Statistics"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "required": [
+      "Python",
+      "Pandas",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "required": [
+      "Python",
+      "Pandas",
+      "Machine Learning"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "required": [
+      "Python",
+      "Pandas",
+      "Statistics",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "required": [
+      "Python",
+      "Pandas",
+      "SQL",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "required": [
+      "Python",
+      "Machine Learning",
+      "NumPy"
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch"
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "required": [
+      "Python",
+      "Machine Learning",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "required": [
+      "Python",
+      "Machine Learning",
+      "NumPy",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "required": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "QA Engineer",
+    "required": [
+      "Testing",
+      "SQL",
+      "Postman"
+    ]
+  },
+  {
+    "title": "QA Engineer",
+    "required": [
+      "Testing",
+      "SQL",
+      "Jira"
+    ]
+  },
+  {
+    "title": "QA Engineer",
+    "required": [
+      "Testing",
+      "SQL",
+      "Git",
+      "Python"
+    ]
+  },
+  {
+    "title": "QA Engineer",
+    "required": [
+      "Testing",
+      "SQL",
+      "Jira",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Automation Tester",
+    "required": [
+      "Selenium",
+      "Java",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Automation Tester",
+    "required": [
+      "Selenium",
+      "Java",
+      "TestNG"
+    ]
+  },
+  {
+    "title": "Automation Tester",
+    "required": [
+      "Selenium",
+      "Java",
+      "Git",
+      "Python"
+    ]
+  },
+  {
+    "title": "Automation Tester",
+    "required": [
+      "Selenium",
+      "Java",
+      "TestNG",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Technical Support Engineer",
+    "required": [
+      "Linux",
+      "Networking",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Technical Support Engineer",
+    "required": [
+      "Linux",
+      "Networking",
+      "DNS"
+    ]
+  },
+  {
+    "title": "Technical Support Engineer",
+    "required": [
+      "Linux",
+      "Networking",
+      "Windows",
+      "Python"
+    ]
+  },
+  {
+    "title": "Technical Support Engineer",
+    "required": [
+      "Linux",
+      "Networking",
+      "SQL",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Technical Support Engineer",
+    "required": [
+      "Linux",
+      "Networking",
+      "DNS",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Engineering Intern",
+    "required": [
+      "Arduino",
+      "IoT",
+      "C"
+    ]
+  },
+  {
+    "title": "Engineering Intern",
+    "required": [
+      "Arduino",
+      "IoT",
+      "ESP32"
+    ]
+  },
+  {
+    "title": "Engineering Intern",
+    "required": [
+      "Arduino",
+      "IoT",
+      "UART",
+      "Python"
+    ]
+  },
+  {
+    "title": "Engineering Intern",
+    "required": [
+      "Arduino",
+      "IoT",
+      "C",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Engineering Intern",
+    "required": [
+      "Arduino",
+      "IoT",
+      "ESP32",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Software Development Intern",
+    "required": [
+      "Java",
+      "Git",
+      "SQL"
+    ]
+  },
+  {
+    "title": "Software Development Intern",
+    "required": [
+      "Java",
+      "Git",
+      "OOP"
+    ]
+  },
+  {
+    "title": "Software Development Intern",
+    "required": [
+      "Java",
+      "Git",
+      "HTML",
+      "Python"
+    ]
+  },
+  {
+    "title": "Software Development Intern",
+    "required": [
+      "Java",
+      "Git",
+      "SQL",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Software Development Intern",
+    "required": [
+      "Java",
+      "Git",
+      "OOP",
+      "CI/CD"
+    ]
+  },
+  {
+    "title": "Security Analyst",
+    "required": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ]
+  },
+  {
+    "title": "Security Analyst",
+    "required": [
+      "Linux",
+      "Networking",
+      "Wireshark"
+    ]
+  },
+  {
+    "title": "Security Analyst",
+    "required": [
+      "Linux",
+      "Networking",
+      "Python"
+    ]
+  },
+  {
+    "title": "Security Analyst",
+    "required": [
+      "Linux",
+      "Networking",
+      "SIEM",
+      "Testing"
+    ]
+  },
+  {
+    "title": "Security Analyst",
+    "required": [
+      "Linux",
+      "Networking",
+      "Wireshark",
+      "CI/CD"
+    ]
+  }
+]
